@@ -9,7 +9,7 @@ besar bertuliskan KOSONG menyala. Orang yang antre di ujung lorong pun
 langsung tahu toilet kosong atau isi — tanpa mengetuk pintu.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/eOp9OP5-REA
 
 ## Komponen
 
